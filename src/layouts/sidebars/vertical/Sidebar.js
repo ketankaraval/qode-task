@@ -57,7 +57,7 @@ const Sidebar = () => {
 
   return (
     <>
-      <div className="site-logo" style={{ width: '240px' }}>
+      <div className="site-logo" style={{ width: '240px' , position: "fixed" }}>
         {/* <a href="/" className="logo"> */}
         {/* <img src={logo} alt="site logo" className="main-logo" /> */}
         <a className="text-qode-ivory font-display text-xl sm:text-2xl font-medium hover:text-qode-amber transition-colors" href="/">Qode</a>
