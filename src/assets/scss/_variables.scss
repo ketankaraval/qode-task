@@ -1,0 +1,141 @@
+/*******************/
+// Theme Fonts
+/*******************/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+$font-family-sans-serif: 'Inter', -apple-system, BlinkMacSystemFont,
+  'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+/*******************/
+// Theme Colors (Muted SaaS like Capitalmind)
+/********************/
+$primary: #059669; // links / actions (green)
+$info: #2563eb;
+$success: #16a34a;
+$warning: #f59e0b;
+$danger: #dc2626;
+
+$dark: #111827;
+$secondary: #6b7280;
+$light: #f9fafb;
+
+$dashcards: #ffffff;
+$close: #9ca3af;
+$failed: #991b1b;
+$verify: #d97706;
+$purple: #7c3aed;
+$imps1: #0284c7;
+$tab: #059669;
+$hrbar: #e5e7eb;
+$submit: #059669;
+$cancel: #6b7280;
+
+$theme-colors: (
+  'primary': $primary,
+  'secondary': $secondary,
+  'success': $success,
+  'info': $info,
+  'warning': $warning,
+  'danger': $danger,
+  'light': $light,
+  'dark': $dark,
+  'close': $close,
+  'failed': $failed,
+  'dash': $dashcards,
+  'verify': $verify,
+  'purple': $purple,
+  'imps1': $imps1,
+  'tab': $tab,
+  'hrbar': $hrbar,
+  'submit': $submit,
+  'cancel': $cancel
+);
+
+/*******************/
+// Gray scale (Critical for exact look)
+/*******************/
+$white: #ffffff !default;
+$gray-100: #f9fafb !default;
+$gray-200: #f3f4f6 !default;
+$gray-300: #e5e7eb !default;
+$gray-400: #d1d5db !default;
+$gray-500: #9ca3af !default;
+$gray-600: #6b7280 !default;
+$gray-700: #374151 !default;
+$gray-800: #1f2937 !default;
+$gray-900: #111827 !default;
+$black: #000 !default;
+
+/*******************/
+// Body & Typography
+/*******************/
+$body-bg: #ffffff !default;
+$body-color: $gray-700 !default;
+
+$font-size-base: 0.875rem !default; // 14px
+$line-height-base: 1.55 !default;
+
+/*******************/
+// Headings (match screenshot)
+//*******************/
+$headings-font-weight: 600 !default;
+$headings-color: $gray-900 !default;
+
+$h1-font-size: 24px !default; // Home
+$h2-font-size: 18px !default;
+$h3-font-size: 16px !default;
+$h4-font-size: 14px !default;
+$h5-font-size: 13px !default;
+$h6-font-size: 12px !default;
+
+/*******************/
+// Font Weights
+/*******************/
+$font-weight-light: 400 !default;
+$font-weight-normal: 400 !default;
+$font-weight-medium: 500 !default;
+$font-weight-bold: 600 !default;
+$font-weight-base: $font-weight-light !default;
+
+/*******************/
+// Cards (flat + subtle)
+/*******************/
+$border-radius: 8px !default;
+$box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+$card-border-width: 1px !default;
+$card-border-color: $gray-200 !default;
+$card-box-shadow: $box-shadow !default;
+$card-spacer-y: 1rem !default;
+$card-spacer-x: 1rem !default;
+
+/*******************/
+// Buttons
+/*******************/
+$btn-font-weight: 500 !default;
+$btn-border-radius: 6px !default;
+$btn-focus-width: 0 !default;
+$btn-box-shadow: none !default;
+$btn-focus-box-shadow: none !default;
+
+/*******************/
+// Sidebar
+/*******************/
+$sidebarWidth: 240px;
+$miniSidebarWidth: 80px;
+
+$sidebartext: $gray-700;
+$sidebartextlight: $gray-500;
+
+$topbarHeight: 60px;
+
+/*******************/
+// Tables & Dropdowns
+/*******************/
+$table-cell-padding-y: 0.75rem !default;
+$table-cell-padding-x: 0.75rem !default;
+
+$dropdown-border-width: 0 !default;
+$dropdown-box-shadow: $box-shadow !default;
+$dropdown-link-hover-bg: $gray-100 !default;
+
+$enable-negative-margins: true;
