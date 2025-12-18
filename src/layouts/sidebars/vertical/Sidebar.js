@@ -114,7 +114,7 @@ const Sidebar = () => {
             </div>
 
             <div className="user-meta">
-              <div className="user-plan">CMP1Y</div>
+              <div className="user-plan text-end">CMP1Y</div>
               <div className="user-validity">Valid till Apr 19, 2025</div>
             </div>
           </div>
